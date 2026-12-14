@@ -1,7 +1,7 @@
 <h1 align="center">Gabriel Rosa Arcangelo</h1>
 
 <p align="center">
-  <b>Senior Backend Engineer • Python & Django • AWS • Distributed Systems • AI Agents • MCP & LLM Integration</b><br/>
+  <b>Senior Python/Django & AI Engineer • AWS • PostgreSQL • Celery, Redis & Distributed Systems • LLM, AI Agents & MCP</b><br/>
   Building scalable backend, cloud, and AI-enabled systems for enterprise SaaS, healthcare, and data-intensive products.<br/>
   Open to remote international opportunities & long-term collaborations • EN / PT-BR
 </p>
@@ -10,10 +10,6 @@
   <a href="https://gabrielrosadev.tech/"><img src="https://img.shields.io/badge/Website-gabrielrosadev.tech-0A0A0A?style=for-the-badge&logo=google-chrome&logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/gabriel-rosa-arcangelo/"><img src="https://img.shields.io/badge/LinkedIn-Gabriel%20Rosa%20Arcangelo-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:grosarcangelo@gmail.com"><img src="https://img.shields.io/badge/Email-grosarcangelo@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Gabriel-Rosa-Arcangelo&style=flat&color=0A0A0A" alt="profile views"/>
 </p>
 
 ---
@@ -32,7 +28,7 @@
 
 | Project | Engineering focus | Validation |
 | --- | --- | --- |
-| [LabExportHub](https://github.com/Gabriel-Rosa-Arcangelo/ngs-lab-hub) | NGS sample workflows, async CSV/XLSX/ZIP exports, JWT/RBAC, MinIO presigned URLs | Docker Compose, OpenAPI, 17 backend tests, frontend lint/build CI |
+| [NGS Lab Hub](https://github.com/Gabriel-Rosa-Arcangelo/ngs-lab-hub) | NGS sample workflows, async CSV/XLSX/ZIP exports, JWT/RBAC, MinIO presigned URLs | Docker Compose, OpenAPI, 17 backend tests, frontend lint/build CI |
 | [Assay Run Orchestrator](https://github.com/Gabriel-Rosa-Arcangelo/assay-run-orchestrator) | Multi-organization assay workflows, state transitions, QC, auditing, and asynchronous manifests | Docker Compose, validated OpenAPI, 9 automated tests and CI |
 | [Partner Integration Gateway](https://github.com/Gabriel-Rosa-Arcangelo/partner-integration-gateway) | Secure HMAC ingestion, idempotency, normalized events, signed webhooks, and dead-letter processing | Docker Compose, validated OpenAPI, 8 automated tests and CI |
 | [Healthcare API](https://github.com/Gabriel-Rosa-Arcangelo/healthcare-api) | Patient, sample, and result APIs with asynchronous clinical document generation | JWT, validated OpenAPI, automated tests and CI |
