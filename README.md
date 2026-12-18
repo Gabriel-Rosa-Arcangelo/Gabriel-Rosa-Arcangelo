@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://gabrielrosadev.tech/"><img src="https://img.shields.io/badge/Website-gabrielrosadev.tech-0A0A0A?style=for-the-badge&logo=google-chrome&logoColor=white" /></a>
+  <a href="https://gabriel-rosa-arcangelo.github.io/"><img src="https://img.shields.io/badge/Website-gabriel--rosa--arcangelo.github.io-0A0A0A?style=for-the-badge&logo=google-chrome&logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/gabriel-rosa-arcangelo/"><img src="https://img.shields.io/badge/LinkedIn-Gabriel%20Rosa%20Arcangelo-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:grosarcangelo@gmail.com"><img src="https://img.shields.io/badge/Email-grosarcangelo@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
